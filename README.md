@@ -48,3 +48,5 @@ up to 39 that is excluded by the shadow inequalities or Scott's bound and, for
 each of the 22 remaining lengths, checks one rational assignment against all
 ordinary and transposed matrix tests together. All 29606 matrices pass, about
 15 seconds in total.
+
+Note: This repo is distilled from a larger research repository that will be made public in the future with its own research article.
